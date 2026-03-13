@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pediatric Dental Clinic – Indore | Healthy Smiles for Happy Kids</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+:root{
+  --green:#4CAF50;
+  --mint:#E3F9E5;
+  --orange:#FFB74D;
+  --blue:#42A5F5;
+  --white:#FFFFFF;
+  --dark:#1a2e1a;
+  --gray:#6b7280;
+  --light-gray:#f9fafb;
+  --radius:18px;
+  --shadow:0 8px 32px rgba(76,175,80,.13);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Nunito',sans-serif;color:var(--dark);background:var(--white);overflow-x:hidden;}
+h1,h2,h3,h4{font-family:'Poppins',sans-serif;}
+
+/* ── NAV ── */
+nav{position:sticky;top:0;z-index:999;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);box-shadow:0 2px 18px rgba(76,175,80,.10);padding:0 5%;}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px;}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;}
+.logo-icon{width:44px;height:44px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff;box-shadow:0 2px 10px rgba(76,175,80,.35);}
+.logo-text{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.05rem;color:var(--dark);line-height:1.15;}
+.logo-text span{color:var(--green);}
+.nav-links{display:flex;gap:28px;list-style:none;}
+.nav-links a{text-decoration:none;color:var(--dark);font-weight:600;font-size:.92rem;transition:color .2s;}
+.nav-links a:hover{color:var(--green);}
+.nav-cta{background:var(--green);color:#fff;padding:10px 22px;border-radius:50px;font-weight:700;font-size:.9rem;text-decoration:none;transition:transform .2s,box-shadow .2s;}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(76,175,80,.4);}
+.hamburger{display:none;background:none;border:none;cursor:pointer;font-size:1.4rem;color:var(--dark);}
+.mobile-menu{display:none;flex-direction:column;background:#fff;padding:20px 5%;gap:14px;border-top:1px solid #e5e7eb;}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{text-decoration:none;color:var(--dark);font-weight:600;font-size:1rem;padding:6px 0;border-bottom:1px solid #f0f0f0;}
+
+/* ── HERO ── */
+.hero{background:linear-gradient(135deg,var(--mint) 0%,#fff 60%);padding:80px 5% 60px;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:-60px;right:-80px;width:420px;height:420px;background:radial-gradient(circle,rgba(76,175,80,.13) 0%,transparent 70%);border-radius:50%;}
+.hero::after{content:'';position:absolute;bottom:-40px;left:-60px;width:300px;height:300px;background:radial-gradient(circle,rgba(66,165,245,.10) 0%,transparent 70%);border-radius:50%;}
+.hero-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;position:relative;z-index:1;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--green);border-radius:50px;padding:6px 16px;font-size:.82rem;font-weight:700;color:var(--green);margin-bottom:18px;}
+.hero h1{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.15;margin-bottom:18px;color:var(--dark);}
+.hero h1 span{color:var(--green);}
+.hero p{font-size:1.08rem;color:var(--gray);line-height:1.75;margin-bottom:32px;max-width:480px;}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
+.btn-primary{background:var(--green);color:#fff;padding:14px 30px;border-radius:50px;font-weight:700;font-size:1rem;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:transform .2s,box-shadow .2s;}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(76,175,80,.45);}
+.btn-outline{background:#fff;color:var(--green);border:2.5px solid var(--green);padding:14px 30px;border-radius:50px;font-weight:700;font-size:1rem;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:all .2s;}
+.btn-outline:hover{background:var(--green);color:#fff;}
+.hero-img{position:relative;}
+.hero-img img{width:100%;border-radius:28px;box-shadow:0 24px 60px rgba(76,175,80,.22);object-fit:cover;aspect-ratio:4/3;}
+.hero-float{position:absolute;background:#fff;border-radius:16px;padding:12px 18px;display:flex;align-items:center;gap:10px;box-shadow:0 8px 24px rgba(0,0,0,.12);}
+.hero-float.f1{top:-18px;right:-12px;font-size:.85rem;font-weight:700;}
+.hero-float.f2{bottom:-16px;left:-12px;font-size:.85rem;font-weight:700;}
+.hero-float .ico{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;}
+
+/* ── SECTION SHARED ── */
+section{padding:80px 5%;}
+.section-inner{max-width:1200px;margin:auto;}
+.section-tag{display:inline-block;background:var(--mint);color:var(--green);font-weight:700;font-size:.8rem;padding:5px 14px;border-radius:50px;margin-bottom:12px;text-transform:uppercase;letter-spacing:.05em;}
+.section-title{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:12px;}
+.section-sub{color:var(--gray);max-width:560px;line-height:1.7;margin-bottom:48px;}
+.center{text-align:center;}
+.center .section-sub{margin-left:auto;margin-right:auto;}
+
+/* wave divider */
+.wave-top{width:100%;overflow:hidden;line-height:0;margin-bottom:-2px;}
+.wave-top svg{display:block;width:100%;}
+
+/* ── WHY CHOOSE US ── */
+.why{background:var(--mint);}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;}
+.feature-card{background:#fff;border-radius:var(--radius);padding:32px 26px;text-align:center;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;border-top:4px solid transparent;}
+.feature-card:nth-child(1){border-color:var(--green);}
+.feature-card:nth-child(2){border-color:var(--orange);}
+.feature-card:nth-child(3){border-color:var(--blue);}
+.feature-card:nth-child(4){border-color:#ab47bc;}
+.feature-card:hover{transform:translateY(-8px);box-shadow:0 16px 48px rgba(76,175,80,.18);}
+.feature-icon{width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.8rem;margin:0 auto 18px;}
+.feature-card:nth-child(1) .feature-icon{background:#e8f5e9;color:var(--green);}
+.feature-card:nth-child(2) .feature-icon{background:#fff8e1;color:var(--orange);}
+.feature-card:nth-child(3) .feature-icon{background:#e3f2fd;color:var(--blue);}
+.feature-card:nth-child(4) .feature-icon{background:#f3e5f5;color:#ab47bc;}
+.feature-card h3{font-size:1.1rem;margin-bottom:10px;}
+.feature-card p{color:var(--gray);font-size:.92rem;line-height:1.65;}
+
+/* ── ABOUT ── */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+.about-img{position:relative;}
+.about-img img{width:100%;border-radius:28px;box-shadow:0 20px 56px rgba(76,175,80,.2);object-fit:cover;aspect-ratio:4/3;}
+.about-badge{position:absolute;bottom:20px;right:-20px;background:var(--green);color:#fff;border-radius:16px;padding:16px 22px;text-align:center;box-shadow:0 8px 24px rgba(76,175,80,.4);}
+.about-badge .num{font-size:2rem;font-weight:800;display:block;}
+.about-badge .lbl{font-size:.78rem;font-weight:600;}
+.about-text .section-sub{margin-bottom:24px;}
+.about-list{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:32px;}
+.about-list li{display:flex;align-items:center;gap:12px;font-weight:600;font-size:.97rem;}
+.about-list li i{color:var(--green);font-size:1rem;width:28px;height:28px;background:var(--mint);border-radius:50%;display:flex;align-items:center;justify-content:center;}
+
+/* ── SERVICES ── */
+.services{background:var(--light-gray);}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px;}
+.service-card{background:#fff;border-radius:var(--radius);padding:30px 24px;box-shadow:var(--shadow);cursor:pointer;transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden;}
+.service-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(76,175,80,0),rgba(76,175,80,.04));opacity:0;transition:opacity .3s;}
+.service-card:hover::before{opacity:1;}
+.service-card:hover{transform:translateY(-8px);box-shadow:0 20px 48px rgba(76,175,80,.18);}
+.service-icon{width:60px;height:60px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:18px;}
+.service-card:nth-child(1) .service-icon{background:#e8f5e9;color:var(--green);}
+.service-card:nth-child(2) .service-icon{background:#fff8e1;color:var(--orange);}
+.service-card:nth-child(3) .service-icon{background:#e3f2fd;color:var(--blue);}
+.service-card:nth-child(4) .service-icon{background:#fce4ec;color:#e91e63;}
+.service-card:nth-child(5) .service-icon{background:#f3e5f5;color:#9c27b0;}
+.service-card:nth-child(6) .service-icon{background:#e0f2f1;color:#009688;}
+.service-card h3{font-size:1.05rem;margin-bottom:8px;}
+.service-card p{color:var(--gray);font-size:.9rem;line-height:1.65;}
+.service-card .arrow{position:absolute;top:24px;right:24px;color:var(--green);opacity:0;transform:translateX(-6px);transition:all .3s;}
+.service-card:hover .arrow{opacity:1;transform:translateX(0);}
+
+/* ── APPOINTMENT FORM ── */
+.appointment{background:linear-gradient(135deg,var(--green) 0%,#388e3c 100%);color:#fff;position:relative;overflow:hidden;}
+.appointment::before{content:'🦷';position:absolute;top:20px;right:5%;font-size:80px;opacity:.08;}
+.appointment::after{content:'⭐';position:absolute;bottom:20px;left:5%;font-size:60px;opacity:.08;}
+.appointment .section-title{color:#fff;}
+.appointment .section-sub{color:rgba(255,255,255,.85);}
+.appointment .section-tag{background:rgba(255,255,255,.2);color:#fff;}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;}
+.form-group{display:flex;flex-direction:column;gap:7px;}
+.form-group label{font-weight:700;font-size:.88rem;color:rgba(255,255,255,.9);}
+.form-group input,.form-group textarea,.form-group select{padding:14px 18px;border-radius:12px;border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.15);color:#fff;font-family:'Nunito',sans-serif;font-size:.97rem;outline:none;transition:border .2s,background .2s;}
+.form-group input::placeholder,.form-group textarea::placeholder{color:rgba(255,255,255,.65);}
+.form-group input:focus,.form-group textarea:focus{border-color:#fff;background:rgba(255,255,255,.25);}
+.form-group textarea{resize:vertical;min-height:110px;}
+.form-span{grid-column:1/-1;}
+.btn-white{background:#fff;color:var(--green);padding:15px 40px;border:none;border-radius:50px;font-family:'Poppins',sans-serif;font-size:1.05rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:10px;transition:transform .2s,box-shadow .2s;}
+.btn-white:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.2);}
+
+/* ── TESTIMONIALS ── */
+.testi{background:var(--mint);}
+.rating-banner{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:18px 28px;margin-bottom:42px;box-shadow:var(--shadow);width:fit-content;}
+.rating-banner .stars{color:#FFB74D;font-size:1.2rem;letter-spacing:2px;}
+.rating-banner .txt{font-weight:700;font-size:1rem;}
+.rating-banner .txt span{color:var(--green);font-size:1.4rem;}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;}
+.testi-card{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);position:relative;}
+.testi-card .quote{font-size:3rem;color:var(--mint);position:absolute;top:10px;right:20px;font-family:serif;line-height:1;}
+.testi-card .stars{color:var(--orange);font-size:.95rem;margin-bottom:12px;}
+.testi-card p{color:var(--gray);font-size:.95rem;line-height:1.7;margin-bottom:18px;}
+.testi-author{display:flex;align-items:center;gap:12px;}
+.testi-avatar{width:46px;height:46px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:1.1rem;}
+.testi-name{font-weight:700;font-size:.97rem;}
+.testi-role{font-size:.82rem;color:var(--gray);}
+
+/* ── GALLERY ── */
+.gallery{background:var(--white);}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;}
+.gallery-item{border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:4/3;cursor:pointer;}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.gallery-item:hover img{transform:scale(1.06);}
+.gallery-item .overlay{position:absolute;inset:0;background:rgba(76,175,80,0);display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.8rem;transition:background .3s,opacity .3s;opacity:0;}
+.gallery-item:hover .overlay{background:rgba(76,175,80,.45);opacity:1;}
+
+/* ── MAP ── */
+.map-section{background:var(--light-gray);}
+.map-wrap{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.map-wrap iframe{width:100%;height:420px;border:none;display:block;}
+
+/* ── FAQ ── */
+.faq{background:var(--mint);}
+.faq-list{display:flex;flex-direction:column;gap:14px;max-width:820px;margin:auto;}
+.faq-item{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;padding:20px 26px;background:none;border:none;cursor:pointer;font-family:'Poppins',sans-serif;font-weight:700;font-size:1rem;color:var(--dark);text-align:left;transition:color .2s;}
+.faq-q:hover{color:var(--green);}
+.faq-q i{transition:transform .3s;color:var(--green);font-size:.9rem;flex-shrink:0;}
+.faq-item.open .faq-q i{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;}
+.faq-a p{padding:0 26px 20px;color:var(--gray);line-height:1.75;font-size:.97rem;}
+.faq-item.open .faq-a{max-height:300px;}
+
+/* ── FOOTER ── */
+footer{background:#1a2e1a;color:#fff;padding:64px 5% 28px;}
+.footer-inner{max-width:1200px;margin:auto;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:40px;margin-bottom:48px;}
+.footer-brand .logo-text{color:#fff;font-size:1.1rem;}
+.footer-brand p{color:rgba(255,255,255,.6);margin-top:14px;line-height:1.7;font-size:.93rem;}
+.footer-social{display:flex;gap:10px;margin-top:20px;}
+.footer-social a{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:#fff;font-size:.95rem;text-decoration:none;transition:background .2s;}
+.footer-social a:hover{background:var(--green);}
+.footer-col h4{font-size:1rem;margin-bottom:18px;color:var(--green);}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.footer-col ul li a{text-decoration:none;color:rgba(255,255,255,.65);font-size:.92rem;transition:color .2s;}
+.footer-col ul li a:hover{color:var(--green);}
+.footer-col ul li{color:rgba(255,255,255,.65);font-size:.92rem;display:flex;align-items:flex-start;gap:8px;}
+.footer-col ul li i{color:var(--green);margin-top:3px;flex-shrink:0;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.footer-bottom p{color:rgba(255,255,255,.45);font-size:.86rem;}
+
+/* ── FLOATING BUTTONS ── */
+.float-wa{position:fixed;bottom:88px;right:22px;z-index:1000;width:58px;height:58px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.6rem;text-decoration:none;box-shadow:0 6px 24px rgba(37,211,102,.5);transition:transform .2s;}
+.float-wa:hover{transform:scale(1.1);}
+.float-call{position:fixed;bottom:22px;right:22px;z-index:1000;width:58px;height:58px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.4rem;text-decoration:none;box-shadow:0 6px 24px rgba(76,175,80,.5);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 6px 24px rgba(76,175,80,.5);}50%{box-shadow:0 6px 36px rgba(76,175,80,.75),0 0 0 10px rgba(76,175,80,.1);}}
+
+/* sticky mobile call bar */
+.sticky-call{display:none;position:fixed;bottom:0;left:0;right:0;z-index:999;background:var(--green);color:#fff;text-align:center;padding:14px;font-family:'Poppins',sans-serif;font-weight:700;font-size:1.05rem;text-decoration:none;gap:10px;align-items:center;justify-content:center;}
+.sticky-call i{font-size:1.2rem;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;text-align:center;}
+  .hero p{margin-left:auto;margin-right:auto;}
+  .hero-btns{justify-content:center;}
+  .about-grid{grid-template-columns:1fr;}
+  .about-badge{right:10px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .nav-links,.nav-cta{display:none;}
+  .hamburger{display:block;}
+}
+@media(max-width:600px){
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-float{display:none;}
+  .sticky-call{display:flex;}
+  body{padding-bottom:54px;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="logo" href="#">
+      <div class="logo-icon">🦷</div>
+      <div class="logo-text">Pediatric<br><span>Dental Clinic</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="nav-cta" href="#appointment">Book Now</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><i class="fas fa-bars"></i></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#why" onclick="toggleMenu()">Why Us</a>
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#services" onclick="toggleMenu()">Services</a>
+    <a href="#testimonials" onclick="toggleMenu()">Reviews</a>
+    <a href="#appointment" onclick="toggleMenu()">📅 Book Appointment</a>
+    <a href="tel:9407166257" onclick="toggleMenu()">📞 Call: 9407166257</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-star" style="color:var(--orange)"></i> Trusted by 500+ Families in Indore</div>
+      <h1>Healthy Smiles for <span>Happy Kids</span> 😄</h1>
+      <p>Pediatric Dental Clinic in Indore provides gentle and friendly dental care specially designed for children — because every little smile matters!</p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="#appointment"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+        <a class="btn-outline" href="tel:9407166257"><i class="fas fa-phone"></i> Call Now</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1588776814546-1ffbb172c29e?w=700&q=80&auto=format" alt="Child smiling at dental clinic"/>
+      <div class="hero-float f1">
+        <div class="ico" style="background:#e8f5e9;color:var(--green)">😊</div>
+        <div><div style="font-weight:800;color:var(--green)">500+</div><div style="color:var(--gray);font-size:.75rem">Happy Kids</div></div>
+      </div>
+      <div class="hero-float f2">
+        <div class="ico" style="background:#fff8e1;color:var(--orange)">⭐</div>
+        <div><div style="font-weight:800;color:var(--orange)">4.9 / 5</div><div style="color:var(--gray);font-size:.75rem">Parent Rating</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why" id="why">
+  <div class="section-inner">
+    <div class="center">
+      <span class="section-tag">Why Parents Trust Us</span>
+      <h2 class="section-title">A Clinic Kids Love to Visit 🌟</h2>
+      <p class="section-sub">We've created a warm and safe space where children feel comfortable and parents feel confident about their child's dental health.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-child"></i></div>
+        <h3>Child-Friendly Environment</h3>
+        <p>Colorful, fun interiors designed to make kids feel at ease. No scary dentist vibes — just a bright, cheerful space!</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-hand-holding-heart"></i></div>
+        <h3>Gentle Dental Treatments</h3>
+        <p>All procedures are performed with extra care and patience specifically tailored to the comfort of young patients.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-user-md"></i></div>
+        <h3>Experienced Pediatric Dentist</h3>
+        <p>Our specialist has years of expertise treating children of all ages, from toddlers to teenagers with compassion.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Comfortable &amp; Safe Care</h3>
+        <p>We follow strict hygiene standards and use child-safe materials and equipment for every treatment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1629909615957-be38d48fbbe4?w=700&q=80&auto=format" alt="Pediatric dental clinic Indore"/>
+        <div class="about-badge">
+          <span class="num">10+</span>
+          <span class="lbl">Years of<br>Care</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">About Pediatric Dental Clinic</h2>
+        <p class="section-sub">Pediatric Dental Clinic in Indore focuses on providing specialized dental care for children in a comfortable and friendly environment. We aim to make dental visits stress-free and enjoyable for kids while ensuring healthy smiles and proper oral care habits that last a lifetime.</p>
+        <ul class="about-list">
+          <li><i class="fas fa-check"></i> Specialized pediatric dental team</li>
+          <li><i class="fas fa-check"></i> Kid-friendly treatment approach</li>
+          <li><i class="fas fa-check"></i> Modern and hygienic equipment</li>
+          <li><i class="fas fa-check"></i> Preventive care & parent education</li>
+          <li><i class="fas fa-check"></i> Conveniently located in Indore</li>
+        </ul>
+        <a class="btn-primary" href="#appointment"><i class="fas fa-calendar-check"></i> Book an Appointment</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <div class="center">
+      <span class="section-tag">Our Services</span>
+      <h2 class="section-title">Dental Services for Kids 🦷</h2>
+      <p class="section-sub">Comprehensive pediatric dental care covering everything your child needs for a healthy, beautiful smile.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-tooth"></i></div>
+        <h3>Kids Dental Checkup</h3>
+        <p>Routine examinations to monitor dental growth and catch problems early before they develop further.</p>
+        <i class="fas fa-arrow-right arrow"></i>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-syringe"></i></div>
+        <h3>Cavity Treatment</h3>
+        <p>Gentle fillings and cavity care using child-appropriate materials ensuring a painless experience.</p>
+        <i class="fas fa-arrow-right arrow"></i>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-shield-virus"></i></div>
+        <h3>Fluoride Treatment</h3>
+        <p>Protective fluoride application to strengthen enamel and keep your child's teeth cavity-free.</p>
+        <i class="fas fa-arrow-right arrow"></i>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-teeth-open"></i></div>
+        <h3>Tooth Extraction</h3>
+        <p>Safe and comfortable extractions when necessary, performed with care to minimize any discomfort.</p>
+        <i class="fas fa-arrow-right arrow"></i>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+        <h3>Preventive Dental Care</h3>
+        <p>Sealants, cleaning, and education to prevent dental issues before they start — the best kind of care!</p>
+        <i class="fas fa-arrow-right arrow"></i>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-smile"></i></div>
+        <h3>Braces Consultation</h3>
+        <p>Expert orthodontic consultation to assess alignment needs and plan the best treatment for your child.</p>
+        <i class="fas fa-arrow-right arrow"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section class="appointment" id="appointment">
+  <div class="section-inner">
+    <div class="center">
+      <span class="section-tag">Easy Scheduling</span>
+      <h2 class="section-title">Book Your Child's Appointment 📅</h2>
+      <p class="section-sub">Fill the form below and our friendly team will confirm your appointment shortly!</p>
+    </div>
+    <form onsubmit="handleForm(event)">
+      <div class="form-grid">
+        <div class="form-group">
+          <label><i class="fas fa-user"></i> Parent / Guardian Name</label>
+          <input type="text" placeholder="Your full name" required/>
+        </div>
+        <div class="form-group">
+          <label><i class="fas fa-phone"></i> Phone Number</label>
+          <input type="tel" placeholder="Your mobile number" required/>
+        </div>
+        <div class="form-group">
+          <label><i class="fas fa-calendar"></i> Preferred Date</label>
+          <input type="date" required/>
+        </div>
+        <div class="form-group">
+          <label><i class="fas fa-stethoscope"></i> Service Required</label>
+          <select style="padding:14px 18px;border-radius:12px;border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.15);color:#fff;font-family:'Nunito',sans-serif;font-size:.97rem;outline:none;">
+            <option value="" style="color:#333">Select a service</option>
+            <option value="checkup" style="color:#333">Kids Dental Checkup</option>
+            <option value="cavity" style="color:#333">Cavity Treatment</option>
+            <option value="fluoride" style="color:#333">Fluoride Treatment</option>
+            <option value="extraction" style="color:#333">Tooth Extraction</option>
+            <option value="preventive" style="color:#333">Preventive Dental Care</option>
+            <option value="braces" style="color:#333">Braces Consultation</option>
+          </select>
+        </div>
+        <div class="form-group form-span">
+          <label><i class="fas fa-comment"></i> Message (Optional)</label>
+          <textarea placeholder="Any special instructions or concerns about your child..."></textarea>
+        </div>
+        <div class="form-span" style="text-align:center;">
+          <button type="submit" class="btn-white"><i class="fas fa-calendar-check"></i> Book Appointment</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi" id="testimonials">
+  <div class="section-inner">
+    <span class="section-tag">Parent Reviews</span>
+    <h2 class="section-title">Happy Parents Reviews 💬</h2>
+    <div class="rating-banner">
+      <div class="stars">★★★★★</div>
+      <div class="txt"><span>4.9</span> Rating from <strong>150+ Happy Parents</strong></div>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="quote">"</div>
+        <div class="stars">★★★★★</div>
+        <p>My 5-year-old used to be terrified of dentists. After one visit here, she actually asks when we're going back! The staff is incredibly warm and the clinic is so colorful and fun.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">P</div>
+          <div>
+            <div class="testi-name">Priya Sharma</div>
+            <div class="testi-role">Mother of Ananya, 5 yrs</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="quote">"</div>
+        <div class="stars">★★★★★</div>
+        <p>Excellent pediatric dental care in Indore! The dentist was extremely patient with my twin boys. They explained everything clearly and made the whole experience stress-free for both kids and parents.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:var(--orange)">R</div>
+          <div>
+            <div class="testi-name">Rahul Verma</div>
+            <div class="testi-role">Father of Aryan &amp; Rohan, 8 yrs</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="quote">"</div>
+        <div class="stars">★★★★★</div>
+        <p>We've been coming here for 3 years now. The clinic is hygienic, modern, and most importantly, my daughter never cries here! Highly recommend to every parent in Indore.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:var(--blue)">S</div>
+          <div>
+            <div class="testi-name">Sunita Agarwal</div>
+            <div class="testi-role">Mother of Riya, 9 yrs</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <div class="center">
+      <span class="section-tag">Gallery</span>
+      <h2 class="section-title">Our Child-Friendly Clinic 📸</h2>
+      <p class="section-sub">Take a peek inside our colorful and welcoming clinic designed just for little ones.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&q=80&auto=format" alt="Pediatric dental clinic interior"/>
+        <div class="overlay"><i class="fas fa-expand"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffbb172c29e?w=600&q=80&auto=format" alt="Dental chair for kids"/>
+        <div class="overlay"><i class="fas fa-expand"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1629909615957-be38d48fbbe4?w=600&q=80&auto=format" alt="Waiting area"/>
+        <div class="overlay"><i class="fas fa-expand"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=600&q=80&auto=format" alt="Treatment room"/>
+        <div class="overlay"><i class="fas fa-expand"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="map-section" id="location">
+  <div class="section-inner">
+    <div class="center">
+      <span class="section-tag">Find Us</span>
+      <h2 class="section-title">Visit Us in Indore 📍</h2>
+      <p class="section-sub" style="margin-bottom:32px;">Conveniently located in Indore — easy to reach for families across the city.</p>
+    </div>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117893.63867936576!2d75.78789635!3d22.7195687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2sIndore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1718000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="section-inner">
+    <div class="center">
+      <span class="section-tag">FAQ</span>
+      <h2 class="section-title">Common Questions from Parents ❓</h2>
+      <p class="section-sub">Everything you need to know before your child's first visit.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          At what age should a child first visit the dentist?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-a"><p>The American Academy of Pediatric Dentistry recommends a child's first dental visit by their first birthday or within 6 months of the first tooth erupting. Early visits help detect problems early and get kids comfortable with dental care.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Are dental treatments safe for kids?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-a"><p>Absolutely! All treatments at our clinic are specially adapted for children using child-safe materials, appropriate dosages, and gentle techniques. Our dentist is trained specifically in pediatric dentistry to ensure maximum comfort and safety.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How can I prevent cavities in children?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-a"><p>Encourage brushing twice daily with fluoride toothpaste, limit sugary snacks and drinks, and schedule regular dental checkups. Dental sealants and fluoride treatments at our clinic are also excellent preventive options.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How often should kids visit the dentist?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-a"><p>We recommend a dental visit every 6 months for routine checkups and cleanings. Some children with a higher risk of cavities or other dental issues may need to visit more frequently as advised by the dentist.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#" style="margin-bottom:4px">
+          <div class="logo-icon">🦷</div>
+          <div class="logo-text footer-brand">Pediatric<br><span>Dental Clinic</span></div>
+        </a>
+        <p>Providing gentle and expert dental care for children in Indore. Building healthy smiles, one little patient at a time.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/919407166257" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="tel:9407166257" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Clinic</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#appointment">Book Appointment</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Dental Services</h4>
+        <ul>
+          <li><a href="#services">Kids Dental Checkup</a></li>
+          <li><a href="#services">Cavity Treatment</a></li>
+          <li><a href="#services">Fluoride Treatment</a></li>
+          <li><a href="#services">Tooth Extraction</a></li>
+          <li><a href="#services">Preventive Care</a></li>
+          <li><a href="#services">Braces Consultation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Information</h4>
+        <ul>
+          <li><i class="fas fa-map-marker-alt"></i>Pediatric Dental Clinic, Indore, Madhya Pradesh, India</li>
+          <li><i class="fas fa-phone"></i><a href="tel:9407166257" style="color:rgba(255,255,255,.65);text-decoration:none">9407166257</a></li>
+          <li><i class="fas fa-clock"></i>Mon–Sat: 9:00 AM – 7:00 PM</li>
+          <li><i class="fas fa-calendar"></i>Sunday: By Appointment</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Pediatric Dental Clinic. All rights reserved. | Indore, India</p>
+      <p>Made with ❤️ for little smiles</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a class="float-wa" href="https://wa.me/919407166257?text=Hello%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment%20for%20my%20child." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+<a class="float-call" href="tel:9407166257" aria-label="Call Now">
+  <i class="fas fa-phone"></i>
+</a>
+
+<!-- STICKY MOBILE CALL BAR -->
+<a class="sticky-call" href="tel:9407166257">
+  <i class="fas fa-phone"></i> Call Now: 9407166257
+</a>
+
+<script>
+function toggleMenu(){
+  const m=document.getElementById('mobileMenu');
+  m.classList.toggle('open');
+}
+
+function toggleFaq(btn){
+  const item=btn.closest('.faq-item');
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!isOpen) item.classList.add('open');
+}
+
+function handleForm(e){
+  e.preventDefault();
+  alert('✅ Thank you! Your appointment request has been submitted. We will call you shortly to confirm. 😊');
+  e.target.reset();
+}
+
+// Smooth entrance animations
+const cards=document.querySelectorAll('.feature-card,.service-card,.testi-card,.gallery-item');
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){
+      en.target.style.opacity='1';
+      en.target.style.transform='translateY(0)';
+    }
+  });
+},{threshold:0.1});
+cards.forEach(c=>{
+  c.style.opacity='0';
+  c.style.transform='translateY(24px)';
+  c.style.transition='opacity .5s ease, transform .5s ease';
+  obs.observe(c);
+});
+</script>
+</body>
+</html>
